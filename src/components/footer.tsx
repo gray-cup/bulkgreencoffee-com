@@ -77,6 +77,11 @@ export default function Footer() {
             More cities →
           </Link>
         </nav>
+        <div className="mt-6 flex">
+          <a href="https://graycup.com" target="_blank" rel="noopener" aria-label="A product of Gray Cup">
+            <img src="/gray-cup-badge.svg" alt="A product of Gray Cup" width={258} height={44} />
+          </a>
+        </div>
       </div>
     </footer>
   );
